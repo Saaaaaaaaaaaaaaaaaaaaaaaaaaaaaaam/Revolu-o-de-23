@@ -1,0 +1,139 @@
+/* Estilo para seção de líderes */
+.lideres {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin: 2rem 0;
+}
+
+.lideres article {
+    background: #556B2F;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+.lideres article:hover {
+    transform: scale(1.02);
+}
+
+.lideres img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 1rem;
+    box-shadow: 0px 3px 8px rgba(0,0,0,0.2);
+}
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #808000;
+    color: #333;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* Cabeçalho */
+header {
+    background: #556B2F;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    position: relative;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    margin-top: 0.5rem;
+}
+
+/* Botão de tema */
+#btn-tema {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: #ecf0f1;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+#btn-tema:hover {
+  background: #bdc3c7;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2c3e50;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e74c3c;   
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 3rem;
+    background: #556B2F;
+}
+
+/* ---------- Tema escuro ---------- */
+body.dark {
+    background: #A0522D;
+    color: #FFE4C4;
+}
+
+body.dark header {
+    background: #8B4513;
+}
+
+body.dark nav a {
+   color: #FFE4C4;
+}
+
+body.dark nav a:hover {
+    color: #f39c12;
+}
+
+body.dark footer {
+    background: #8B4513;
+    color: #ddd;
+}
+
+body.dark #btn-tema {
+    background: #444;
+    color: #fff;
+}
+
+/* Estilo para a imagem principal */
+.imagem-principal {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+.imagem-principal img {
+  max-width: 90%;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+}

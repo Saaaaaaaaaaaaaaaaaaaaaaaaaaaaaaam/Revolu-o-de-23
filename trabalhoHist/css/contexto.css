@@ -1,0 +1,207 @@
+/* Estilo geral */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #808000;
+  color: #333;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Cabeçalho */
+header {
+  background: #556B2F;
+  color: white;
+  text-align: center;
+  padding: 2rem 1rem;
+  position: relative;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+}
+
+header p {
+  font-size: 1.2rem;
+  margin-top: 0.5rem;
+}
+
+/* Botão de tema */
+#btn-tema {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #ecf0f1;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+#btn-tema:hover {
+  background: #bdc3c7;
+}
+
+/* Blocos seccionados */
+.bloco {
+  padding: 2rem 1rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Cartão genérico reutilizável */
+.card {
+  background: #556B2F;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  padding: 1.25rem;
+}
+
+/* Lista com marcadores confortáveis */
+.lista-marcadores {
+  margin: 0.5rem 1rem;
+  line-height: 1.7;
+}
+
+/* Grade de imagens reaproveitável */
+.grid-imagens {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  margin-top: 1rem;
+}
+
+.fig img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+}
+.fig figcaption {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-top: 0.4rem;
+}
+
+/* Linha do tempo simples */
+.linha-do-tempo {
+  list-style: none;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  position: relative;
+}
+.linha-do-tempo li {
+  display: grid;
+  grid-template-columns: 24px 1fr;
+  column-gap: 0.75rem;
+  align-items: start;
+  padding: 0.75rem 0;
+  position: relative;
+}
+.linha-do-tempo li::before {
+  content: "";
+  position: absolute;
+  left: 11px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(0,0,0,0.1);
+}
+.linha-do-tempo .ponto {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #2c3e50;
+  box-shadow: 0 0 0 4px rgba(44,62,80,0.15);
+}
+.linha-do-tempo .conteudo h3 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.05rem;
+}
+
+/* Navegação de retorno */
+.nav-voltar ul {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0 0;
+}
+
+/* Modo escuro para novos componentes */
+body.dark {
+  background: #A0522D;
+  color: #FFE4C4;
+}
+
+body.dark header {
+  background: #8B4513;
+}
+
+body.dark nav a {
+  color: #FFE4C4;
+}
+
+body.dark nav a:hover {
+  color: #f39c12;
+}
+
+body.dark footer {
+  background: #8B4513;
+  color: #ddd;
+}
+
+body.dark #btn-tema {
+  background: #444;
+  color: #fff;
+}
+
+body.dark .card {
+  background: #8B4513;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+body.dark .fig figcaption {
+  color: #ddd;
+}
+body.dark .linha-do-tempo li::before {
+  background: rgba(255,255,255,0.12);
+}
+body.dark .linha-do-tempo .ponto {
+  background: #f1f1f1;
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.12);
+}
+
+
+/* Navegação */
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  padding: 0;
+  gap: 2rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #2c3e50;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #e74c3c;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  padding: 1rem;
+  margin-top: 3rem;
+  background: #556B2F;
+}
+
+
